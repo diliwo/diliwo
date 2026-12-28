@@ -1,32 +1,21 @@
 ## Hi there 👋
-### Cloud-Native .NET / Full-Stack Engineer
+I help businesses build, modernise, and secure .NET applications, from backend APIs and enterprise integrations to cloud-native, multi-tenant SaaS platforms. I'm a Senior Software Engineer with 6+ years of professional experience, specialising in .NET development, distributed systems, software architecture and cloud-native engineering. 
 
-I'm a software engineer based in Brussels, Belgium, specializing in .NET, Angular, and cloud-native application development.
+#### HOW I CAN HELP YOU
 
-I enjoy solving engineering problems involving application architecture, distributed systems, data isolation, security, and reliable software delivery.
+1. .NET Backend & API Development • C#, .NET, ASP.NET Core, REST APIs and EF Core. • Clean Architecture, Domain-Driven Design (DDD), CQRS and MediatR. • Enterprise integrations and business process automation. • PostgreSQL, SQL Server and MongoDB. • Background processing with Hangfire and Elsa Workflows. 
+2. Secure Multi-Tenant SaaS Development • SaaS architecture and backend development. • Authentication and authorisation using JWT, OAuth 2.0, OpenID Connect and CIAM. • Tenant isolation, permission-based access control and PostgreSQL Row-Level Security (RLS). • API gateway integration using Kong and YARP. • Automated security and integration testing. 
+3. Microservices & Distributed Systems • Microservice architecture and service decomposition. • Event-driven architecture with RabbitMQ and MassTransit. • Transactional outbox and idempotent message processing. • Reliable asynchronous workflows. • Incremental modernisation of legacy applications. 
+4. Cloud-Native Engineering & DevOps • Docker, Kubernetes, Helm and Talos Linux. • Azure Kubernetes Service (AKS) and Azure Container Apps. • CI/CD with Azure DevOps and GitHub Actions. • Application monitoring and troubleshooting with Grafana and Azure Application Insights. • Automated unit and integration testing with xUnit. 
+5. Full-Stack Development • Angular, TypeScript and Blazor. • Business applications and enterprise workflows. • Backend and frontend integration. • Application maintenance, modernisation, and performance improvements. 
 
-I'm currently developing Zeka, a SaaS platform for social organisations, while exploring how AI coding agents can contribute to software engineering through reproducible verification, human oversight, and practical workflows.
+#### PROFESSIONAL EXPERIENCE
 
-### 🚀 What I'm building
+In the energy sector, I developed secure .NET APIs, integrated enterprise systems with SAP, implemented company-scoped authorisation, and maintained Blazor applications. I also worked with containerised services deployed on Azure Kubernetes Service. In the public administration and social services sector, I developed business applications, automated document workflows, implemented asynchronous communication between services, supported database migrations and maintained containerised environments. 
 
-#### Zeka — SaaS for social organisations
+#### HOW I WORK
 
-A .NET and Angular SaaS project designed to help social organisations manage clients and cases.
-
-My engineering focus includes:
-
-* Multi-tenant architecture and PostgreSQL data isolation.
-* Authorization and security boundaries.
-* Clean Architecture and distributed-system design.
-* Automated testing, CI/CD, and reviewable architectural decisions.
-
-#### AI-assisted software engineering
-
-I'm developing practical workflows for working with AI coding agents while maintaining human accountability.
-
-My approach emphasizes explicit requirements, bounded implementation tasks, independent technical review, reproducible test evidence, and human approval.
-
-I also share reusable engineering skills developed through practical challenges encountered while building Zeka and working with AI coding agents.
+I focus on understanding your business requirements, identifying technical risks and delivering secure, maintainable and reliable software in manageable increments. I leverage AI-assisted engineering workflows to accelerate development while maintaining rigorous code reviews, automated testing and human oversight. For existing applications, we can start with a focused technical assessment, identify the main issues and define a practical implementation roadmap. I work independently, communicate in English and French, and take responsibility for the quality of my deliverables. Whether you need a new application, a secure SaaS backend, enterprise integrations or help modernizing an existing .NET system, let's discuss your project!
 
 Feel free to connect with me here:
 
