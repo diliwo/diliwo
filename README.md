@@ -11,11 +11,17 @@ I help businesses build, modernise, and secure .NET applications, from backend A
 
 #### PROFESSIONAL EXPERIENCE
 
-In the energy sector, I developed secure .NET APIs, integrated enterprise systems with SAP, implemented company-scoped authorisation, and maintained Blazor applications. I also worked with containerised services deployed on Azure Kubernetes Service. In the public administration and social services sector, I developed business applications, automated document workflows, implemented asynchronous communication between services, supported database migrations and maintained containerised environments. 
+In the energy sector, I developed secure .NET APIs, integrated enterprise systems with SAP, implemented company-scoped authorisation, and maintained Blazor applications. I also worked with containerised services deployed on Azure Kubernetes Service. 
+
+In the public administration and social services sector, I developed business applications, automated document workflows, implemented asynchronous communication between services, supported database migrations and maintained containerised environments. 
 
 #### HOW I WORK
 
-I focus on understanding your business requirements, identifying technical risks and delivering secure, maintainable and reliable software in manageable increments. I leverage AI-assisted engineering workflows to accelerate development while maintaining rigorous code reviews, automated testing and human oversight. For existing applications, we can start with a focused technical assessment, identify the main issues and define a practical implementation roadmap. I work independently, communicate in English and French, and take responsibility for the quality of my deliverables. Whether you need a new application, a secure SaaS backend, enterprise integrations or help modernizing an existing .NET system, let's discuss your project!
+I focus on understanding your business requirements, identifying technical risks and delivering secure, maintainable and reliable software in manageable increments. 
+
+I leverage AI-assisted engineering workflows to accelerate development while maintaining rigorous code reviews, automated testing and human oversight. 
+
+For existing applications, we can start with a focused technical assessment, identify the main issues and define a practical implementation roadmap. I work independently, communicate in English and French, and take responsibility for the quality of my deliverables. Whether you need a new application, a secure SaaS backend, enterprise integrations or help modernising an existing .NET system, let's discuss your project!
 
 Feel free to connect with me here:
 
